@@ -1,0 +1,34 @@
+﻿# Kernel module build artifacts
+*.o
+*.ko
+*.cmd
+.*.cmd
+*.mod
+*.mod.c
+*.mod.o
+*.lto.o
+*.lds
+*.symvers
+*.order
+.tmp_versions/
+
+# Compiled binaries & APKs (distribute via GitHub Releases)
+kmem_helper
+cli/kmem_helper
+cli/test_mem_target
+KMemToolkit.apk
+*.apk
+*.so
+*.dex
+
+# Local / personal notes & build dirs
+README.txt
+overlay-build/
+*.keystore
+*.jks
+.DS_Store
+Thumbs.db
+
+publish-github.*
+
+Microsoft/
